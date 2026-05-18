@@ -1,6 +1,10 @@
 import './style.css';
 import { FightingGame } from './game.js';
 import { setupArenaConfigTools } from './configTools.js';
+import { inject } from '@vercel/analytics';
+
+// Initialize Vercel Web Analytics
+inject();
 
 setupArenaConfigTools();
 
